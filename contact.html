@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar"> 
+        <!-- LOGO + BRAND -->
+        <div class="brand">
+            <img src="images/logo.png"
+                 alt="Security Systems Logo"
+                 class="logo-img">
+            <h1 class="brand-name">SECURITY SYSTEMS</h1>
+        </div>
+
+        <!-- NAVIGATION -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- CONTACT SECTION -->
+<section class="services-section">
+    <div class="container">
+
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h1 style="font-size: 40px; color: white; margin-bottom: 15px;">Contact Us</h1>
+            <p style="color: #9ca3af; font-size: 18px;">Get in touch with our security coordinators today.</p>
+        </div>
+
+       
+        <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
+
+            
+            <div class="service-card">
+                <h3 style="border-bottom: 2px solid #2d2d2d; padding-bottom: 10px; margin-bottom: 20px;">Office Information</h3>
+                <ul style="list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 15px;">
+                    <li>
+                        <strong style="color: white; display: block; font-size: 14px; text-transform: uppercase;">Email Address</strong>
+                        <span style="color: #9ca3af;">info@securitysystems.co.bw</span>
+                    </li>
+                    <li>
+                        <strong style="color: white; display: block; font-size: 14px; text-transform: uppercase;">Phone Lines</strong>
+                        <span style="color: #9ca3af;">+267 390 0000</span>
+                    </li>
+                    <li>
+                        <strong style="color: white; display: block; font-size: 14px; text-transform: uppercase;">Headquarters Location</strong>
+                        <span style="color: #9ca3af;">Gaborone, Botswana</span>
+                    </li>
+                </ul>
+            </div>
+
+            
+            <form class="service-card" style="display: flex; flex-direction: column; gap: 20px;">
+                
+                <div>
+                    <label style="color: #9ca3af; display: block; margin-bottom: 8px; font-weight: 500;">Full Name</label>
+                    <input type="text" 
+                           style="width: 100%; padding: 12px 16px; background: #121212; border: 1px solid #2d2d2d; border-radius: 8px; color: white; font-size: 16px; outline: none; transition: 0.3s;"
+                           required>
+                </div>
+
+                <div>
+                    <label style="color: #9ca3af; display: block; margin-bottom: 8px; font-weight: 500;">Email</label>
+                    <input type="email" 
+                           style="width: 100%; padding: 12px 16px; background: #121212; border: 1px solid #2d2d2d; border-radius: 8px; color: white; font-size: 16px; outline: none; transition: 0.3s;"
+                           required>
+                </div>
+
+                <div>
+                    <label style="color: #9ca3af; display: block; margin-bottom: 8px; font-weight: 500;">Message</label>
+                    <textarea rows="5" 
+                              style="width: 100%; padding: 12px 16px; background: #121212; border: 1px solid #2d2d2d; border-radius: 8px; color: white; font-size: 16px; outline: none; resize: vertical; transition: 0.3s;"
+                              required></textarea>
+                </div>
+
+               
+                <button type="submit" class="cta-btn" style="border: none; cursor: pointer; width: 100%; margin-top: 10px;">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Security Systems Botswana | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
